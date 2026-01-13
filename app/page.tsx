@@ -2,7 +2,8 @@ import BgGradient from "@/components/common/BgGradient";
 import HowItWorksSection from "@/components/home/HowItWorksSection";
 import DemoSection from "@/components/home/DemoSection";
 import HeroSection from "@/components/home/HeroSection";
-import { Button } from "@/components/ui/button";
+import PricingSection from "@/components/home/PricingSection";
+import CTASection from "@/components/home/CTASection";
 
 
 export default function Home() {
@@ -13,10 +14,10 @@ export default function Home() {
         <HeroSection />
         <DemoSection />
         <HowItWorksSection />
+        <PricingSection />
+        <CTASection />
       </div>
 
-      {/* <PricingSection /> */}
-      {/* <CTASection /> */}
 
     </div>
   );

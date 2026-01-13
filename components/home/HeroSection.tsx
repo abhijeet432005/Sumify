@@ -19,16 +19,16 @@ const HeroSection = () => {
       </div>
 
       <h1 className="font-black text-center py-6">
-        Transfome PDF's into{" "}
+        Transform PDF's into{" "}
         <span className="relative inline-block">
-          <span className="relative z-10 px-2">consice</span>
+          <span className="relative z-10 px-2">concise</span>
 
           <span
             className="absolute inset-0 bg-rose-200/50 -rotate-2 rounded-lg -skew-y-1"
             aria-hidden="true"
           ></span>
         </span>{" "}
-        simmaries
+        summaries
       </h1>
 
       <h2 className="text-lg sm:text-xl lg:text-2xl text-center px-4 lg:px-0 lg:max-w-4xl text-gray-600">

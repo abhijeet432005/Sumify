@@ -1,22 +1,28 @@
-import React from 'react'
+import { cn } from "@/lib/utils";
+import React from "react";
 
-const BgGradient = ({children, className}: {
-    children?: React.ReactNode;
-    className?: string;
+const BgGradient = ({
+  className,
+}: {
+  className?: string;
 }) => {
   return (
-    <div className={`relative isolate ${className}`}>
-        <div aria-hidden='true' className='pointer-events-none absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-30'>
-            <div
-                style={{
-                    clipPath: "polygon(74.1% 44.1%, 100% 61.1%, 97.5% 27.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 42.5% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)",
-                }}
-                className='relative left-[calc(50%-11rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-linear-to-br from-emerald-500 via-teal-500 to-cyan-500 opacity-20 sm:left-[calc(50%-30rem)] sm:w-[72rem]'
-            />
-        </div>
-        {children}
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-30"
+    >
+      <div
+        style={{
+          clipPath:
+            "polygon(74.1% 44.1%, 100% 61.1%, 97.5% 27.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 42.5% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)",
+        }}
+        className={cn(
+          "relative left-[calc(50%-11rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-linear-to-br from-emerald-500 via-teal-500 to-cyan-500 opacity-20 sm:left-[calc(50%-30rem)] sm:w-[72rem]",
+          className
+        )}
+      />
     </div>
-  )
-}
+  );
+};
 
-export default BgGradient
+export default BgGradient;

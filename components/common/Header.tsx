@@ -4,6 +4,7 @@ import { FileText } from "lucide-react";
 import Link from "next/link";
 import React, { useState } from "react";
 import NavLink from "./NavLink";
+import { SignedIn, SignedOut, UserButton } from "@clerk/nextjs";
 
 const Header = () => {
   const [loggedin, setloggedin] = useState(false);
@@ -21,21 +22,26 @@ const Header = () => {
 
         <div className="flex lg:justify-center gap-4 lg:gap-12 lg:items-center">
           <NavLink href="/#pricing">Pricing</NavLink>
-          {loggedin && <NavLink href="/dashboard">Your Summaries</NavLink>}
+          <SignedIn>
+            <NavLink href="/dashboard">Your Summaries</NavLink>
+          </SignedIn>
         </div>
 
         <div className="flex lg:justify-end lg:flex-1">
-          {loggedin ? (
+          <SignedIn>
             <div className="flex gap-2 items-center">
               <NavLink href="/upload">Upload A PDF</NavLink>
               <div>Pro</div>
-              <button>User</button>
+              <SignedIn>
+                <UserButton />
+              </SignedIn>
             </div>
-          ) : (
-            <div>
+          </SignedIn>
+
+            <SignedOut>
               <NavLink href="/sign-in">Sign In</NavLink>
-            </div>
-          )}
+            </SignedOut>
+
         </div>
       </nav>
     </>
